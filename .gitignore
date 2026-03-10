@@ -36,6 +36,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# nested repo (optional: remove if you want to track as submodule)
+zp-web/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts

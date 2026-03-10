@@ -1,0 +1,36 @@
+---
+description: Use shadcn MCP, Magic UI MCP, and ui-ux-pro-max skill when creating or editing UI
+alwaysApply: false
+---
+# UI creation with shadcn, Magic UI, and ui-ux-pro-max
+
+When creating or editing UI in this project, follow this workflow:
+
+## 1. Design direction (ui-ux-pro-max skill)
+
+- **Before** implementing UI, read the **ui-ux-pro-max** skill at `C:\Users\pc\.cursor\skills\ui-ux-pro-max\SKILL.md`.
+- Use it for: styles, color palettes, font pairings, UX guidelines, and chart types.
+- Prefer its recommendations for layout, spacing, and visual consistency.
+
+## 2. shadcn components (shadcn MCP)
+
+- Use the **shadcn MCP** (server: `user-shadcn`) when adding or auditing shadcn/ui components.
+- **Before adding a component**: call `list_items_in_registries` or `get_project_registries` to see what’s available.
+- **To add a component**: use `get_add_command_for_items` to get the correct `npx shadcn@latest add ...` command.
+- **For implementation examples**: use `get_item_examples_from_registries` or `view_items_in_registries`.
+- **To search**: use `search_items_in_registries` for finding components by name or purpose.
+- **For quality checks**: use `get_audit_checklist` when reviewing shadcn usage.
+
+## 3. Magic UI components (Magic UI MCP)
+
+- Use the **Magic UI MCP** (server: `user-@magicuidesign/mcp`) when using Magic UI patterns or components.
+- **Discover components**: use `listRegistryItems` to see available items.
+- **Get implementation details**: use `getRegistryItem` for a specific component.
+- **Search**: use `searchRegistryItems` to find components by name or description.
+
+## 4. Order of use
+
+1. **Design**: Apply ui-ux-pro-max for layout, colors, typography, and UX.
+2. **Primitives & structure**: Prefer shadcn for buttons, forms, dialogs, and base components.
+3. **Motion & effects**: Use Magic UI for animated or “magic” UI (e.g. borders, text effects, cards).
+4. **Consistency**: Keep spacing, tokens, and patterns aligned with ui-ux-pro-max and the chosen component sets.
